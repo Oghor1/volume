@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        .outter {
+            height: 300px;
+            width: 50px;
+            border: 1px solid black;
+            border-radius: 20px;
+            background-color: gray;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .inner {
+            width: 100%;
+             background-color: black;
+             position: absolute;
+             bottom: 0;
+             /* height: 300px; */
+        }
+
+        .inc-btn {
+            margin: auto;
+        }
+
+        .dec-btn {
+            margin: auto;
+        }
+
+        section {
+            width: 50%;
+            margin: 100px auto;
+        }
+
+        /* To prevent double-tap zoom and improve touch feel */
+        button {
+            touch-action: none;
+            user-select: none;
+        }   
+
+    </style>
+</head>
+<body>
+    <section>
+        <div class="outter">
+            <div class="inner"></div>
+        </div>
+
+        <button class="inc-btn">increase</button>
+        <button class="dec-btn">decrease</button>
+    </section>
+    
+    <script src="./volume.js"></script>
+</body>
+</html>
